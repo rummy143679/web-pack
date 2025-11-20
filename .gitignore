@@ -1,0 +1,42 @@
+# Node modules
+node_modules/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Build output
+dist/
+build/
+.cache/
+.temp/
+
+# Vite
+.vite/
+
+# Webpack
+webpack-stats.json
+
+# Coverage reports
+coverage/
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+
+# IDE specific
+.vscode/
+.idea/
+
+# Optional: Ignore lockfile (if team not using same manager)
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
